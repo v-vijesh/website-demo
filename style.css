@@ -263,6 +263,11 @@ main {
   border-radius: var(--border-radius-circle);
 }
 
+.tile-tagline span {
+    display: inline-block;
+    margin: 0 15px;
+}
+
 .project-story {
   font-size: var(--font-size-m);
   text-align: center;
@@ -661,6 +666,32 @@ main {
   height: auto;
   min-height: 420px;
   overflow: hidden;
+}
+
+.key-features {
+    width: 50%;
+    margin: 30px auto;
+    text-align: left;
+}
+
+.key-features h3 {
+    text-align: center;
+}
+
+.key-features ol {
+    padding-left: 20px;
+}
+
+.key-features li {
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+    .key-features {
+        width: 90%;
+    }
 }
 
 /* End of Tile Sim project */
