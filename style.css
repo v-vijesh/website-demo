@@ -843,4 +843,40 @@ main {
     }
 
 }
+
+/* Certification - Tablet */
+@media (max-width: 1024px) {
+    .cert-img {
+        gap: 15px;
+    }
+
+    .cert-img img {
+        height: 320px;
+        max-width: 48%;
+    }
+}
+
+/* Certification - Mobile */
+@media (max-width: 767px) {
+    .certification {
+        padding: 10px 10px 20px;
+    }
+
+    .cert-logo {
+        width: 70px;
+        height: 70px;
+    }
+
+    .cert-img {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .cert-img img {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+}
 /* End of Tile Sim project */
