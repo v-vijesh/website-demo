@@ -1086,3 +1086,56 @@ main {
 
 }
 /* End of Tile Sim project */
+
+/* =================================
+   CHITRAKATHAA - MOBILE
+================================= */
+
+/* Step 1: Heading and story */
+@media (max-width: 767px) {
+
+    .project-chitrakathaa {
+        padding: 10px 0 60px;
+    }
+
+    /* Project heading */
+    .project-chitrakathaa .project-header {
+        gap: 8px;
+        padding: 0 10px;
+    }
+
+    .project-chitrakathaa .project-header .project-img {
+        width: 40px;
+        height: 40px;
+        flex-shrink: 0;
+    }
+
+    .project-chitrakathaa .project-header .project-title {
+        font-size: 1.25rem;
+        padding: 10px 0;
+    }
+
+    .project-chitrakathaa .project-header .project-title::after {
+        width: 120px;
+    }
+
+    /* Story text */
+    .project-chitrakathaa .project-story {
+        padding: 10px;
+        font-size: 1rem;
+        text-align: center;
+    }
+
+    .project-chitrakathaa .project-story p {
+        padding: 8px 2px;
+    }
+
+    .project-chitrakathaa .project-story ul {
+        padding: 0 2px;
+    }
+
+    .project-chitrakathaa .project-story ul li {
+        padding: 6px 0;
+        line-height: 1.6;
+    }
+  }
