@@ -1019,4 +1019,70 @@ main {
         right: 5px;
     }
 }
+
+@media (max-width: 768px) {
+
+    .project-tilesim .cards {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+        min-height: auto;
+        height: auto;
+        gap: 20px;
+        padding: 10px;
+        box-sizing: border-box;
+    }
+
+    .project-tilesim .cards > .card {
+        width: auto;
+        margin: 0;
+        box-sizing: border-box;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    /* YouTube card */
+    .project-tilesim .cards > .card:nth-child(2) {
+        height: 80svh;
+        min-height: 480px;
+    }
+
+    .project-tilesim .cards > .card:nth-child(2) iframe {
+        width: 100%;
+        height: 100%;
+        flex: 1;
+        min-height: 0;
+    }
+
+    /* Role heading */
+    .project-tilesim .role .header-title {
+        white-space: normal;
+        overflow-wrap: break-word;
+        line-height: 1.4;
+        padding: 10px 5px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .project-tilesim .tools-body {
+        padding: 0 4px;
+    }
+
+    .project-tilesim .tech-item img {
+        width: 65px;
+        height: 65px;
+    }
+
+    .project-tilesim .tech-logo svg,
+    .project-tilesim .tech-logo img {
+        width: 75px;
+        height: 40px;
+    }
+
+}
 /* End of Tile Sim project */
