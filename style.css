@@ -942,4 +942,81 @@ main {
         padding-left: 25px;
     }
 }
+
+/* TileSimulator - Challenges and Screenshot Slider */
+@media (max-width: 768px) {
+
+    /* Stack the challenge card and slider */
+    .project-tilesim .project-details {
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        padding: 0 10px;
+        box-sizing: border-box;
+        gap: 20px;
+    }
+
+    /* App Development Challenges card */
+    .project-tilesim .project-details .fourty-percent {
+        flex: none;
+        width: 100%;
+        margin: 0;
+        box-sizing: border-box;
+    }
+
+    .project-tilesim .project-details .fourty-percent .card-body {
+        padding: 15px 20px;
+    }
+
+    /* Slider container */
+    .project-tilesim .project-details .slider-container {
+        width: 100%;
+        max-width: 100%;
+        flex: 0 0 100%;
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+    }
+
+    /* Slider viewport */
+    .project-tilesim .project-details .slider-wrapper {
+        width: 100%;
+        max-width: 100%;
+        margin: 0 0 40px;
+        padding: 0;
+        box-sizing: border-box;
+        overflow: hidden;
+    }
+
+    .project-tilesim .project-details .ss-list {
+        display: flex;
+    }
+
+    /* Display one screenshot at a time */
+    .project-tilesim .project-details .ss-item {
+        flex: 0 0 100%;
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        height: auto;
+    }
+
+    .project-tilesim .project-details .ss-item .ss-image {
+        display: block;
+        width: 100%;
+        height: 420px;
+        max-height: 420px;
+        object-fit: contain;
+        box-sizing: border-box;                
+    }
+
+    /* Slider navigation arrows */
+    .project-tilesim .project-details .swiper-button-prev {
+        left: 5px;
+    }
+
+    .project-tilesim .project-details .swiper-button-next {
+        right: 5px;
+    }
+}
 /* End of Tile Sim project */
