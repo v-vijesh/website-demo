@@ -733,4 +733,114 @@ main {
     }
 }
 
+/* =================================
+   RESPONSIVE HEADER
+================================= */
+
+/* Tablet */
+@media (max-width: 1024px) {
+
+    header .navbar {
+        padding: 8px 15px;
+    }
+
+    .navbar .nav-logo {
+        width: 230px;
+    }
+
+    .navbar .nav-menu .nav-item .nav-item-link {
+        font-size: 0.95rem;
+        padding: 8px 10px;
+    }
+
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+
+    header .navbar {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 5px 10px 10px;
+        gap: 2px;
+    }
+
+    /* Logo */
+    .navbar .nav-logo {
+        width: 100%;
+        height: 65px;
+        display: flex;
+        justify-content: center;
+        overflow: visible;
+    }
+
+    .navbar .nav-logo .logo-container {
+        position: relative;
+        display: inline-block;
+        padding-left: 0;
+    }
+
+    .navbar .nav-logo .logo-container .logo-img {
+        height: 60px;
+        width: auto;
+    }
+
+    .navbar .nav-logo .logo-container .logo-text {
+        font-size: 1.5rem;
+        padding-left: 0;
+        left: 50%;
+        white-space: nowrap;
+    }
+
+    /* Contact details */
+    .navbar .nav-menu {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 2px;
+        width: 100%;
+    }
+
+    .navbar .nav-menu .nav-item {
+        justify-content: center;
+        width: 100%;
+    }
+
+    .navbar .nav-menu .nav-item .nav-item-link {
+        font-size: 0.85rem;
+        padding: 2px 5px;
+    }
+
+    .navbar .nav-menu .nav-item img {
+        width: 20px;
+        height: 20px;
+    }
+
+    .navbar .nav-menu .nav-text {
+        font-size: 0.85rem;
+    }
+
+    /* Adjust content below fixed header */
+    main {
+        padding-top: 145px;
+    }
+}
+
+/* Small mobile screens */
+@media (max-width: 380px) {
+
+    .navbar .nav-menu .nav-item .nav-item-link {
+        font-size: 0.75rem;
+    }
+
+    .navbar .nav-menu .nav-text {
+        font-size: 0.8rem;
+    }
+
+    main {
+        padding-top: 140px;
+    }
+
+}
 /* End of Tile Sim project */
