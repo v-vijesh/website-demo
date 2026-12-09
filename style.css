@@ -1139,3 +1139,88 @@ main {
         line-height: 1.6;
     }
   }
+
+  /* Step 2: Cards */
+@media (max-width: 768px) {
+
+    /* Stack the three cards */
+    .project-chitrakathaa .cards {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+        min-height: auto;
+        height: auto;
+        gap: 20px;
+        padding: 10px;
+        box-sizing: border-box;
+    }
+
+    .project-chitrakathaa .cards > .card {
+        width: auto;
+        height: auto;
+        margin: 0;
+        box-sizing: border-box;
+    }
+
+    /* Tools card */
+    .project-chitrakathaa .tools-body {
+        padding: 0 4px;
+    }
+
+    .project-chitrakathaa .tech-list li {
+        padding: 6px 0;
+    }
+
+    .project-chitrakathaa .tech-item img {
+        width: 65px;
+        height: 65px;
+    }
+
+    /* YouTube card */
+    .project-chitrakathaa .cards > .card:nth-child(2) {
+        height: 80svh;
+        min-height: 480px;
+    }
+
+    .project-chitrakathaa .cards > .card:nth-child(2) iframe {
+        width: 100%;
+        height: 100%;
+        flex: 1;
+        min-height: 0;
+    }
+
+    /* Role card */
+    .project-chitrakathaa .chitrakathaa-role {
+        height: auto;
+        min-height: auto;
+        overflow: visible;
+    }
+
+    .project-chitrakathaa .role .header-title {
+        white-space: normal;
+        overflow-wrap: break-word;
+        line-height: 1.4;
+        padding: 10px 5px;
+    }
+
+    .project-chitrakathaa .role-body {
+        padding: 10px 15px 0 20px;
+    }
+
+    .project-chitrakathaa .tech-logo svg,
+    .project-chitrakathaa .tech-logo img {
+        width: 75px;
+        height: 40px;
+    }
+        /* Role card list spacing */
+    .project-chitrakathaa .role-body ul {
+        padding: 10px 20px 0 40px;
+    }
+
+    .project-chitrakathaa .role-body ul ul {
+        padding: 10px 0 0 25px;
+    }
+}
+
+
